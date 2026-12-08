@@ -128,7 +128,7 @@ body{
 
 #cpp p{
 	height: 100%;
-	width: 80%;
+	width: 90%;
 	border: 0px;
 	border-top-left-radius: 10px;
 	border-bottom-left-radius: 10px;
@@ -152,7 +152,7 @@ body{
 
 #dsa p{
 	height: 100%;
-	width: 80%;
+	width: 90%;
 	border: 0px;
 	border-top-left-radius: 10px;
 	border-bottom-left-radius: 10px;
@@ -176,7 +176,7 @@ body{
 
 #html p{
 	height: 100%;
-	width: 80%;
+	width: 90%;
 	border: 0px;
 	border-top-left-radius: 10px;
 	border-bottom-left-radius: 10px;
@@ -200,7 +200,7 @@ body{
 
 #css p{
 	height: 100%;
-	width: 70%;
+	width: 80%;
 	border: 0px;
 	border-top-left-radius: 10px;
 	border-bottom-left-radius: 10px;
@@ -224,7 +224,7 @@ body{
 
 #nodejs p{
 	height: 100%;
-	width: 60%;
+	width: 80%;
 	border: 0px;
 	border-top-left-radius: 10px;
 	border-bottom-left-radius: 10px;
@@ -296,7 +296,7 @@ body{
 
 #python p{
 	height: 100%;
-	width: 70%;
+	width: 90%;
 	border: 0px;
 	border-top-left-radius: 10px;
 	border-bottom-left-radius: 10px;
@@ -320,7 +320,7 @@ body{
 
 #ms p{
 	height: 100%;
-	width: 90%;
+	width: 95%;
 	border: 0px;
 	border-top-left-radius: 10px;
 	border-bottom-left-radius: 10px;
@@ -444,10 +444,11 @@ body{
 .timeline_divider{
 	position: absolute;
 	font-size: larger;
-	height: 73%;
+	height: 100%;
 	width: 0px;
 	border: 2px dashed gray;
-	top: 10%;
+	top: 0;
+	bottom: 0;
 	left: 50%;
 }
 
@@ -518,10 +519,10 @@ body{
 .timeline_divider-ed{
 	position: absolute;
 	font-size: larger;
-	height: 65%;
+	height: 100%;
 	width: 0px;
 	border: 2px dashed gray;
-	top: 15%;
+	top: 0;
 	left: 50%;
 }
 
