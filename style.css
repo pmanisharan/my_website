@@ -444,11 +444,11 @@ body{
 .timeline_divider{
 	position: absolute;
 	font-size: larger;
-	height: auto;
+	height: 100%;
 	width: 0px;
 	border: 2px dashed gray;
-	top: 35%;
-	bottom: 10%;
+	top: 0;
+	bottom: 0;
 	left: 50%;
 	transform: translateX(-50%);
 }
