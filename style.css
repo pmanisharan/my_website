@@ -447,7 +447,8 @@ body{
 	height: 90%;
 	width: 0px;
 	border: 2px dashed gray;
-	top: 10%;
+	top: 5%;
+	bottom: 5%;
 	left: 50%;
 	transform: translateX(-50%);
 }
