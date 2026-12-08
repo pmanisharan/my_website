@@ -444,11 +444,12 @@ body{
 .timeline_divider{
 	position: absolute;
 	font-size: larger;
-	height: 85%;
+	height: calc(20% + 0.25rem);
 	width: 0px;
 	border: 2px dashed gray;
 	top: 15%;
 	left: 50%;
+	transform: translateX(-50%);
 }
 
 .timetraveller{
@@ -502,6 +503,7 @@ body{
 	height: 0.5rem;
 	border-radius: 50%;
 	background-color: gray;
+	z-index: 2;
 }
 
 .timeline-box-ed:nth-child(2n+1)::after{
@@ -513,6 +515,7 @@ body{
 	height: 0.5rem;
 	border-radius: 50%;
 	background-color: gray;
+	z-index: 2;
 }
 
 .timeline_divider-ed{
