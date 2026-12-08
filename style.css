@@ -444,10 +444,10 @@ body{
 .timeline_divider{
 	position: absolute;
 	font-size: larger;
-	height: calc(20% + 0.25rem);
+	height: 90%;
 	width: 0px;
 	border: 2px dashed gray;
-	top: 15%;
+	top: 10%;
 	left: 50%;
 	transform: translateX(-50%);
 }
